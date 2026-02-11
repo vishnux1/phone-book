@@ -1,0 +1,73 @@
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.phonebook {
+    width: 100%;
+    max-width: 400px;
+    background-color: black;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.phonebook img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+    justify-content: center;
+}
+
+input {
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    max-width: 400px;
+    margin: auto;
+    padding: 0;
+}
+
+li {
+    background: white;
+    padding: 10px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.form input {
+    flex: 1 1 100%;
+}
+
+.form button {
+    width: 100%;
+}

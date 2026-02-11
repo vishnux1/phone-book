@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Phonebook App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <h2>Phonebook Application</h2>
+    <div style="display: flex; justify-content: center;">
+    <div class="phonebook">
+        <img src="./img/phone book.JPG" alt="character image">
+    <div class="searchbox" style="display: flex; justify-content: center; margin-bottom: 2rem;">
+ <input type="text" id="search" placeholder="Search by name or phone" onkeyup="searchContact()">
+   </div>
+
+ <div class="form">
+        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <button onclick="addContact()">Add Contact</button>
+    </div>
+    <br>
+
+   
+<div >
+    <ul id="contactList"></ul>
+    </div>
+</div>
+</div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
